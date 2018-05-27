@@ -1,1 +1,1 @@
-* [Kristina  Ausen](https://github.com/Kristinaausen/cse-prac6-pm.wiki.git ) 
+* [Kristina  Ausen](https://github.com/Kristinaausen/cse-prac6-pm/wiki/Kristina-Ausen ) 
